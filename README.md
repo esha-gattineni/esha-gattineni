@@ -27,17 +27,17 @@ Backed by 200+ Java tests on a real PostgreSQL database. The card network is sim
 ## More projects
 
 **[LLM Orchestration Router](https://github.com/esha-gattineni/LLM-orchestration-router)** · Python, FastAPI, LangChain
+
 Sends each request to one of two AI models, falls back if the first one fails, and tracks cost per call. It also turns a plain-English card policy into validated spending limits.
 
 **[Offer Ranking](https://github.com/esha-gattineni/Financial-Offer-Ranking-Engagement-Platform)** · Python, TensorFlow, FastAPI
+
 Predicts which offer someone is most likely to click, trained on 1M rows of public ad-click data. Features only use clicks from the past, so the results aren't inflated by future data.
 
 ## Skills
 
-| | |
-| --- | --- |
-| **Languages** | Java, Python, SQL, TypeScript |
-| **Backend** | Spring Boot, FastAPI, REST APIs, PostgreSQL, Flyway |
-| **Payments** | Authorization, holds and settlement, double-entry ledgers, idempotency, reconciliation |
-| **AI and ML** | LangGraph, LangChain, OpenAI and Claude APIs, TensorFlow, scikit-learn |
-| **Testing and delivery** | JUnit, Testcontainers, pytest, k6, Docker, GitHub Actions |
+- **Languages:** Java, Python, SQL, TypeScript
+- **Backend:** Spring Boot, FastAPI, REST APIs, PostgreSQL, Flyway
+- **Payments:** Authorization, holds and settlement, double-entry ledgers, idempotency, reconciliation
+- **AI and ML:** LangGraph, LangChain, OpenAI and Claude APIs, TensorFlow, scikit-learn
+- **Testing and delivery:** JUnit, Testcontainers, pytest, k6, Docker, GitHub Actions
