@@ -1,43 +1,24 @@
 # Esha Gattineni
 
-**Software engineer: payments, ledgers and AI for finance** · San Francisco, CA · [LinkedIn](https://www.linkedin.com/in/esha-gattineni)
+### Software Engineer · Payments, Fintech & AI
 
-I build backends that move money correctly, even when requests repeat, servers crash or two payments race for the same balance. I also build AI tools for finance teams, with hard limits on what the AI can touch.
+3 years' experience · San Francisco · [LinkedIn](https://www.linkedin.com/in/esha-gattineni)
 
-**Open to:** backend, payments and applied AI engineering roles in fintech and banking.
+**Java · Spring Boot · Python · PostgreSQL · React · LangGraph**
 
-## Featured: Card Authorization Engine
+### I built a card payment engine. [Try to break it →](https://card-auth-engine.vercel.app)
 
-**[Live demo](https://card-auth-engine.vercel.app)** (no sign-up) · **[Code](https://github.com/esha-gattineni/card-auth-engine)** · Java 21, Spring Boot, PostgreSQL, React, LangGraph
+[![Live demo: a card payment is approved in milliseconds, a repeated payment is only held once, and a stolen-card attack is blocked](card-engine.gif)](https://card-auth-engine.vercel.app)
 
-Approves or declines corporate card payments, holds and settles the money, and reconciles it against the card network's records.
+- **Never holds the money twice:** a repeated payment gets the same answer
+- **Survives a crash:** 20 of 20 payments approved during an outage were recovered
+- **Catches stolen-card testing** and freezes the card
+- **Read-only AI agent** investigates payment mismatches and can't move money
 
-| What fintech teams care about | How it's handled |
-| --- | --- |
-| **Correct balances** | Double-entry, append-only ledger. Postgres itself rejects unbalanced entries and overdrafts |
-| **Duplicate payments** | Every network ID is idempotent. An ID reused for a different payment is refused and raises an alert |
-| **Race conditions** | Row locks in one fixed order. Two cards can't both spend the last $100 |
-| **Outages** | Approvals made while the engine is down are saved first, then recorded after a restart |
-| **Fraud** | Spending limits, card-testing detection, and shadow mode for trying new rules safely |
-| **Reconciliation** | Finds missing, duplicate, unmatched and wrong-amount charges in the clearing file |
-| **AI with controls** | An agent investigates mismatches with read-only access. Code checks every record and amount it cites, and a person decides |
+200+ tests · [See the code](https://github.com/esha-gattineni/card-auth-engine)
 
-Backed by 200+ Java tests on a real PostgreSQL database. The card network is simulated. Start with the [design decisions](https://github.com/esha-gattineni/card-auth-engine/blob/main/docs/decisions.md).
+### Also built
 
-## More projects
+**[LLM Router](https://github.com/esha-gattineni/LLM-orchestration-router)**: sends each request to one of two AI models, with fallback and cost tracking · FastAPI, LangChain
 
-**[LLM Orchestration Router](https://github.com/esha-gattineni/LLM-orchestration-router)** · Python, FastAPI, LangChain
-
-Sends each request to one of two AI models, falls back if the first one fails, and tracks cost per call. It also turns a plain-English card policy into validated spending limits.
-
-**[Offer Ranking](https://github.com/esha-gattineni/Financial-Offer-Ranking-Engagement-Platform)** · Python, TensorFlow, FastAPI
-
-Predicts which offer someone is most likely to click, trained on 1M rows of public ad-click data. Features only use clicks from the past, so the results aren't inflated by future data.
-
-## Skills
-
-- **Languages:** Java, Python, SQL, TypeScript
-- **Backend:** Spring Boot, FastAPI, REST APIs, PostgreSQL, Flyway
-- **Payments:** Authorization, holds and settlement, double-entry ledgers, idempotency, reconciliation
-- **AI and ML:** LangGraph, LangChain, OpenAI and Claude APIs, TensorFlow, scikit-learn
-- **Testing and delivery:** JUnit, Testcontainers, pytest, k6, Docker, GitHub Actions
+**[Offer Ranking](https://github.com/esha-gattineni/Financial-Offer-Ranking-Engagement-Platform)**: predicts which offer gets the click, trained on 1M rows of public ad data · TensorFlow
